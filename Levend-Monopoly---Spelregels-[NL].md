@@ -20,6 +20,7 @@ Wanneer je de app opent krijg je de vraag om je teamnaam in te vullen en om toes
 Nadat je een teamnaam hebt ingevuld kun je van start! Je kunt de locaties zien in het overzicht (linker screenshot) en op de kaart (rechter screenshot). Je kunt de kaart openen in het menu met de knop rechts bovenin. Op de kaart staat ook een blauw stipje bij je huidige locatie. Zie je geen blauw stipje, dan heb je misschien toch geen toestemming gegeven om je locatie met de app te delen. Ga nu naar een van de locaties. Je kunt onderweg gewoon je scherm vergrendelen zodat je veilig de locatie kunt bereiken.
 
 ![Overzicht van locaties](https://i.imgur.com/4TXeKs1.png)
+
 ![Kaart van locaties](https://i.imgur.com/5hvJY2s.png)
 
 # Op een locatie
@@ -31,6 +32,7 @@ Wanneer je binnen 100 meter van de locatie bent kun je de app weer openen. Je kr
 Vanuit het menu kun je zien hoeveel geld je bezit (linker screenshot) en wat de tussenstand is (rechter screenshot). 
 
 ![Geld](https://i.imgur.com/Xz4mcQZ.png)
+
 ![Score](https://i.imgur.com/SIRYa19.png)
 
 # Geld op
