@@ -71,7 +71,7 @@ Wanneer is het spel afgelopen?
 
 Kan ik ook per ongeluk dubbel huur betalen?
 
-> Nee, dit kan niet. Je betaalt alleen huur als de vorige locatie waar je bent geweest een andere is dan de locatie waar je nu bent. Als je dus je telefoon twee keer ontgrendeld op een locatie waar je huur moet betalen, betaal je maar één keer. Als je tussendoor een andere locatie bezoekt betaal je wel weer.
+> Nee, dit kan niet. Je betaalt alleen huur als de vorige locatie waar je bent geweest een andere is dan de locatie waar je nu bent. Als je dus je telefoon twee keer ontgrendelt op een locatie waar je huur moet betalen, betaal je maar één keer. Als je tussendoor een andere locatie bezoekt betaal je wel weer.
 
 Kan een telefoon van team wisselen?
 
