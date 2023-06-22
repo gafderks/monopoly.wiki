@@ -14,18 +14,18 @@ Wanneer je de app opent krijg je de vraag om je teamnaam in te vullen en om toes
 # Locatie zoeken
 Nadat je een teamnaam hebt ingevuld kun je van start! Je kunt de locaties zien op de kaart (zie screenshot). Je kunt de kaart openen in het menu met de knop rechts bovenin. Op de kaart staat ook een blauw stipje bij je huidige locatie. Zie je geen blauw stipje, dan heb je misschien toch geen toestemming gegeven om je locatie met de app te delen. Ga nu naar een van de locaties. Je kunt onderweg gewoon je scherm vergrendelen zodat je veilig de locatie kunt bereiken.
 
-![Kaart van locaties](https://i.imgur.com/5hvJY2s.png)
+![Kaart van locaties](https://i.imgur.com/otB2Rrr.png)
 
 # Op een locatie
 Wanneer je binnen 60 meter van de locatie bent kun je de app weer openen. Je krijgt dan een popup te zien waarin staat dat je de vlag hebt veroverd.
 Als je de popup krijgt, hoef je verder niets te doen, je kunt naar een nieuwe locatie gaan. Krijg je geen popup, controleer dan of je locatie goed werkt door te kijken of het blauwe stipje dat je locatie aangeeft in de buurt van de vlag is.
 
-![Kaart van een locatie](https://i.imgur.com/t3fu8oy.png)
+![Popup bij verovering](https://i.imgur.com/EutEJ4Dl.png)
 
-# Geld en tussenstand bekijken
+# Tussenstand bekijken
 Vanuit het menu kun je zien hoeveel vlaggen je bezit en wat de tussenstand is. 
 
-![Score](https://i.imgur.com/SIRYa19.png)
+![Score](https://i.imgur.com/HcVR0to.png)
 
 # Einde van het spel
 Het spel is afgelopen op een afgesproken tijdstip. Je kunt ervoor kiezen dat de winnaar het team is met de meeste waarde aan vlaggen of met het meeste aantal vlaggen.
